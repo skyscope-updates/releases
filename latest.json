@@ -1,0 +1,8 @@
+{
+ "version": "0.2.4",
+ "new": "The whole map, saved on your card",
+ "file": "skyscope-0.2.4.bin",
+ "size": 1602400,
+ "sha256": "ce408f80bc82acc82b75e8dbe4400c82ed0fd19b2edd692754f051d89a5ac7ed",
+ "sig": "3045022100ab1603fe88751e83965347ec56d6e2f5784b0a9b242c3369fdce0d18199207720220130976f228c6fa67118d7521c42530becd2cec4632236ffb98b65049ce39157f"
+}
