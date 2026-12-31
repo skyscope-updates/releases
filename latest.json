@@ -1,8 +1,8 @@
 {
- "version": "0.2.4",
- "new": "The whole map, saved on your card",
- "file": "skyscope-0.2.4.bin",
- "size": 1602400,
- "sha256": "ce408f80bc82acc82b75e8dbe4400c82ed0fd19b2edd692754f051d89a5ac7ed",
- "sig": "3045022100ab1603fe88751e83965347ec56d6e2f5784b0a9b242c3369fdce0d18199207720220130976f228c6fa67118d7521c42530becd2cec4632236ffb98b65049ce39157f"
+ "version": "0.2.5",
+ "new": "Faster, every town, planes stay on screen",
+ "file": "skyscope-0.2.5.bin",
+ "size": 2268368,
+ "sha256": "f79b022d8171479cd09dd43ea5b61629ee14f6e49ad433776bdf506f87f1e3ae",
+ "sig": "304402202ff7bc09afc6e4cf0ed8af60a486e366c1fb2a75f624838dc3e0df721746a95b02200e602a492c27e202934d0c1a3f39c169932a2e01ff61046a1aa5a80ab43163fa"
 }
